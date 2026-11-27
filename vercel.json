@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.theulyssesuniverse.com"
+        }
+      ],
+      "destination": "https://theulyssesuniverse.com/$1",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
