@@ -367,10 +367,10 @@ export default function AboutPage() {
           <div className="mt-16 max-w-3xl mx-auto bg-void-dark border border-gold/10 rounded-lg p-8">
             <div className="flex items-center justify-between gap-4 mb-3 flex-wrap">
               <p className="font-ui text-xs uppercase tracking-[0.15em] text-gold/70">
-                Trilogy companion + game blueprint
+                Trilogy companion
               </p>
               <span className="inline-flex items-center font-ui text-xs uppercase tracking-wider text-gold bg-gold/10 border border-gold/30 px-3 py-1 rounded-full">
-                Game coming 2027
+                Companion volume
               </span>
             </div>
             <h3 className="font-display text-2xl text-text-primary tracking-wide mb-3">
@@ -384,13 +384,9 @@ export default function AboutPage() {
               trilogy and want to see the strategic logic underneath.
             </p>
             <p className="font-body text-text-secondary leading-relaxed mb-6">
-              The book is also the design blueprint for{" "}
-              <strong className="text-text-primary">
-                The Art of War
-              </strong>{" "}
-              - a video game launching in 2027 that turns the trilogy&apos;s
-              strategic playbook into interactive form. Development is active.
-              Build progress and dev-log are published at game.theulyssesuniverse.com.
+              The world has its own games as well: The Odyssey, a puzzle
+              adventure in 25 levels, and ECHOS, a first-person shooter in
+              early development.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -399,7 +395,7 @@ export default function AboutPage() {
                 rel="noopener noreferrer"
                 className="font-ui font-semibold text-sm uppercase tracking-[0.05em] bg-gold text-void-black px-5 py-2.5 rounded-lg hover:bg-gold-light transition-colors"
               >
-                The Art of War - Coming 2027 -&gt;
+                See the games -&gt;
               </a>
               <Link
                 href="/books"

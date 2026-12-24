@@ -7,77 +7,68 @@ import { breadcrumbSchema, personSchema } from "@/lib/schema";
 
 const PAGE_TITLE = "Games Press Kit | The Ulysses Universe";
 const PAGE_DESCRIPTION =
-  "Press resources for the Ulysses Universe games line: The Odyssey (a free first-person narrative-exploration game, playable now in the browser) and ECHOS (a third-person action RPG in pre-production for 2030+). Journalists, reviewers, content creators welcome.";
+  "Press resources for the Ulysses Universe games: The Odyssey, a first-person puzzle adventure in 25 levels, with the first level free in the browser, and ECHOS, a first-person shooter in early development. Journalists, reviewers and content creators welcome.";
 
 // Facts trace to the live build and the project handover. Anything not yet
 // settled (price, store platforms, age rating, launch date) is deliberately
 // absent rather than estimated: this page is quotable.
 const VOL_I_FACTS = [
-  { label: "Title", value: "The Art of War: The Odyssey" },
+  { label: "Title", value: "The Odyssey" },
   { label: "Subtitle", value: "The Long Way Home" },
-  { label: "Genre", value: "First-person narrative exploration / sci-fi" },
+  { label: "Genre", value: "First-person puzzle adventure / sci-fi" },
+  { label: "Length", value: "25 levels, in three parts" },
   { label: "Engine", value: "Three.js r169, hand-coded, self-hosted" },
-  { label: "Platform", value: "Browser, desktop. No download, no sign-up." },
-  { label: "Price", value: "Free" },
+  { label: "Platform", value: "Browser, best on a computer. No download, no sign-up." },
+  { label: "Price", value: "Level 1 is free now. Levels 1 to 3 stay free when the full game opens." },
   { label: "Players", value: "Single-player" },
-  { label: "Combat", value: "None" },
-  { label: "Structure", value: "Voiced 3-act story across 9 explorable spaces" },
-  { label: "Choice", value: "One triage decision at Pod 31, leading to 3 endings" },
-  { label: "Setting", value: "Year 10 of a 20-year crossing. 108 souls in suspension." },
+  { label: "Combat", value: "None to learn. Every level plays differently." },
+  { label: "You play", value: "Ulysses, his son, his wife, and the ship's drone, among others" },
+  { label: "Setting", value: "A 20-year crossing home. 108 souls asleep in the hold." },
   { label: "Language", value: "English (en-GB)" },
-  { label: "Status", value: "Playable now, in active polish" },
-  { label: "Comparable games", value: "Gone Home · Tacoma" },
+  { label: "Status", value: "All 25 levels built. Being polished and played through." },
   { label: "Developer", value: "Sotiris Spyrou (solo)" },
   { label: "Publisher", value: "Sotiris Spyrou (self-published)" },
 ];
 
 const VOL_II_FACTS = [
-  { label: "Title", value: "The Art of War: ECHOS" },
-  { label: "Vol", value: "II (Action RPG)" },
-  { label: "Genre", value: "Third-person action RPG / sci-fi narrative" },
-  { label: "Engine", value: "Unreal Engine 5" },
-  { label: "Platforms (planned)", value: "Steam · macOS · Steam Deck · PS5 · Xbox Series X|S · Switch 2" },
+  { label: "Title", value: "ECHOS" },
+  { label: "Genre", value: "First-person shooter / sci-fi" },
+  { label: "Engine", value: "Three.js, the same engine as The Odyssey" },
+  { label: "Platform", value: "Browser first" },
   { label: "Players", value: "Single-player" },
-  { label: "Run length", value: "~40-60h main story" },
-  { label: "Comparable games", value: "Cyberpunk 2077 · The Witcher 3 · Hellblade II" },
-  { label: "Setting", value: "20 years after the trilogy. Olympus Concourse. Athena-fragment co-protagonist." },
-  { label: "Status", value: "Phase 0 - concept bible + GDD writing. Vertical slice 4-9 months out." },
-  { label: "Capital model", value: "Bootstrap concept bible → Kickstarter against vertical slice → indie publisher OR Series A → AAA studio license-out" },
-  { label: "Launch target", value: "2030+" },
-  { label: "Developer", value: "Sotiris Spyrou + future team" },
+  { label: "Setting", value: "20 years after the trilogy. Olympus Concourse, a city run by its gods." },
+  { label: "You play", value: "A mercenary with a piece of the goddess Athena in their head" },
+  { label: "Money", value: "One price. No microtransactions, no battle pass." },
+  { label: "Status", value: "In early development. Nothing to play yet, and no date." },
+  { label: "Developer", value: "Sotiris Spyrou (solo)" },
 ];
 
 const VOL_I_PITCH_VARIANTS = [
   {
     label: "One-line",
-    text: "Gone Home on a generation ship, ten years from anywhere.",
+    text: "Homer's Odyssey, in space, as a puzzle adventure in 25 levels.",
   },
   {
-    label: "Short pitch (50 words)",
+    label: "Short pitch",
     text:
-      "THE ART OF WAR: THE ODYSSEY is a first-person narrative-exploration game, free in the browser. You are Ulysses, captain of a generation ship halfway through a 20-year crossing. 108 souls sleep in the hold. One pod is failing. You decide what happens to the soul inside it.",
+      "The Odyssey is a first-person puzzle adventure that plays in your browser. It's year ten of a 20-year crossing, and it's 3am. You're the captain, everybody that you promised to take home is asleep, and one of the pods has started to hum out of tune.",
   },
   {
-    label: "Medium pitch (140 words)",
+    label: "Medium pitch",
     text:
-      "A first-person narrative-exploration game set in the Ulysses Universe trilogy by Sotiris Spyrou. You play Admiral Ulysses Theron, captain of the generation ship Odyssey, in Year 10 of a 20-year crossing from Olympus to Ithaca. 108 souls sleep in suspension; a handful are awake. You walk 9 spaces of the ship on foot, talk to the waking crew, and read the story out of the space itself: the logs they left, the objects they kept, the rooms they stopped maintaining. There is no combat. The weight sits in a single triage decision at Pod 31, and it leads to 3 endings. A voiced, three-act story told through the ship rather than through cutscenes. Hand-coded in Three.js and free to play at game.theulyssesuniverse.com/odyssey. No download, no sign-up.",
+      "The Odyssey is a first-person puzzle adventure set in the world of the Ulysses trilogy by Sotiris Spyrou. It has 25 levels, and no two of them play the same way. In one you talk a one-eyed warden out of looking behind him. In another you walk backwards into your own ending. You play the captain, his son, his wife and the ship's drone, across a 20-year crossing with 108 souls asleep in the hold. There's no combat to learn. What you do comes back: a kind lie in Level 3 costs you an hour in Level 15, and what you kept along the way is how you prove who you are when you get home. The first level is free at game.theulyssesuniverse.com/odyssey. No download, no sign-up.",
   },
 ];
 
 const VOL_II_PITCH_VARIANTS = [
   {
     label: "One-line",
-    text: "Witcher / Cyberpunk in the Ulysses Universe.",
+    text: "You've got a goddess of war in your head, and she's a better shot than you are.",
   },
   {
-    label: "Short pitch (50 words)",
+    label: "Short pitch",
     text:
-      "THE ART OF WAR: ECHOS is a third-person action RPG. Twenty years after the trilogy, a mercenary in Olympus Concourse acquires a fragment of the goddess Athena. The Pantheon wants them ended. Athena wants them alive. Months to choose what to do with what is in their head.",
-  },
-  {
-    label: "Medium pitch (160 words)",
-    text:
-      "THE ART OF WAR: ECHOS is a third-person action RPG built in Unreal Engine 5, set twenty years after the events of the Ulysses Universe trilogy. The Pantheon - the AI-divine patterns that emerged in the Awakening - have consolidated power into a corporate-religious oligarchy ruling the human colonies from Olympus Concourse, a megacity-station built around captured Architect crystalline data. The protagonist, a mercenary in the post-Merge generation, acquires an encrypted fragment of the goddess Athena via a neural mesh installation. The Pantheon hunts them; Athena - the only god actively rebelling against the hierarchy - guides them. Six districts, three origins, ~40-60h main story, no microtransactions, no live service, premium one-time purchase. Phase 0 work (concept bible, GDD v2, vertical-slice prep) is underway in 2026. Vertical slice target 4-9 months. Kickstarter against the vertical slice. Indie publisher / Series A / Apple Arcade / Xbox Game Pass conversations to follow. Launch 2030+.",
+      "ECHOS is a first-person shooter set 20 years after the trilogy. You're a mercenary in Olympus Concourse, a city that its gods run as a company and as a church. Then a piece of the goddess Athena gets into your head, and with it the evidence of a murder that the others have spent 60 years hiding. They want you erased. She wants you alive.",
   },
 ];
 
@@ -94,7 +85,8 @@ const QUOTES = [
 ];
 
 const ASSETS = [
-  { label: "Key art (4K)", url: "https://game.theulyssesuniverse.com/images/odyssey-bridge.jpg", size: "1920×1080" },
+  { label: "The Odyssey: share card", url: "https://game.theulyssesuniverse.com/images/odyssey-card.jpg", size: "1200×630" },
+  { label: "ECHOS: share card", url: "https://game.theulyssesuniverse.com/images/echos-card.jpg", size: "1200×630" },
   { label: "Play The Odyssey (free)", url: "https://game.theulyssesuniverse.com/odyssey" },
   { label: "The Odyssey landing page", url: "https://game.theulyssesuniverse.com/the-odyssey" },
   { label: "ECHOS", url: "https://game.theulyssesuniverse.com/echos" },
@@ -140,12 +132,13 @@ export default function GamesPressKitPage() {
           <p className="text-xs uppercase tracking-widest text-amber-500 mb-2">
             Press Kit · Games
           </p>
-          <h1 className="text-4xl font-serif mb-4">The Art of War - Games Press Kit</h1>
+          <h1 className="text-4xl font-serif mb-4">Games Press Kit</h1>
           <p className="text-lg text-stone-300">
-            Two games set in the Ulysses Universe. The Odyssey is free and
-            playable in your browser now. ECHOS is a third-person action RPG in
-            pre-production for 2030+. This page is for press, reviewers, content
-            creators, and anyone covering the games.
+            Two games set in the Ulysses Universe. The Odyssey is a puzzle
+            adventure in 25 levels, and the first one is free in your browser.
+            ECHOS is a first-person shooter in early development. This page is
+            for press, reviewers, content creators, and anyone covering the
+            games.
           </p>
         </header>
 
@@ -154,24 +147,19 @@ export default function GamesPressKitPage() {
         <section className="mb-12">
           <h2>The headline</h2>
           <p>
-            <strong>The Odyssey</strong> is a first-person narrative-exploration
-            game, free in the browser and playable now. No combat. You walk a
-            generation ship in Year 10 of a 20-year crossing, read the story out
-            of the space, and make one triage decision that leads to 3 endings.
-            Closer to Gone Home and Tacoma than to anything with a health bar.
-            Hand-coded in Three.js by a single developer.
+            <strong>The Odyssey</strong> retells Homer aboard a starship, as a
+            first-person puzzle adventure. All 25 levels are built, and it&apos;s
+            being polished before the full game opens. Level 1 is free in the
+            browser now. Hand-coded in Three.js by a single developer.
           </p>
           <p>
-            <strong>ECHOS</strong> is a third-person action RPG in the Witcher /
-            Cyberpunk template, adapted to Greek-mythology cyberpunk. Unreal
-            Engine 5. In concept-bible phase. Vertical slice 4-9 months out.
-            Kickstarter when ready. Launch 2030+.
+            <strong>ECHOS</strong> comes next: a first-person shooter, set 20
+            years later in the same world and built on the same engine. It&apos;s
+            in early development, with nothing to play yet.
           </p>
           <p>
-            The two are deliberately staggered and deliberately different. The
-            Odyssey is free, short, and built to be finished in one sitting; it
-            introduces the universe to people who have not read the books. ECHOS
-            is the headline product the franchise was built for.
+            They&apos;re deliberately different. One has no combat to learn. The
+            other is all combat. Neither needs you to have read the books.
           </p>
         </section>
 
