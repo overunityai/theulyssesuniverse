@@ -3,7 +3,7 @@ import Link from "next/link";
 import { GreekKeyDivider } from "@/components/ui/GreekKeyDivider";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
-import { SITE_URL, AMAZON_LINKS } from "@/lib/constants";
+import { SITE_URL, AMAZON_LINKS, pageTitle } from "@/lib/constants";
 import { FAQSection } from "@/components/blog/FAQSection";
 
 const PAGE_TITLE = "Reading Group Guide | The Ulysses Universe";
@@ -34,7 +34,7 @@ const READING_GROUP_FAQ = [
 ];
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: pageTitle(PAGE_TITLE),
   description: PAGE_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/reading-group` },
   openGraph: {

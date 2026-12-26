@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { GreekKeyDivider } from "@/components/ui/GreekKeyDivider";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { SITE_URL, SITE_NAME, AUTHOR } from "@/lib/constants";
+import { SITE_URL, SITE_NAME, AUTHOR, pageTitle } from "@/lib/constants";
 import { ContactForm } from "@/components/contact/ContactForm";
 
 const PAGE_TITLE = "Contact | The Ulysses Universe";
@@ -10,7 +10,7 @@ const PAGE_DESCRIPTION =
   "Contact Sotiris Spyrou, author of the Ulysses Universe trilogy. Use the form below for reader messages, press enquiries, and reviewer requests.";
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: pageTitle(PAGE_TITLE),
   description: PAGE_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/contact` },
   openGraph: {

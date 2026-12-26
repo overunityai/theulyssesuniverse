@@ -6,7 +6,7 @@ import { getAllPosts, BLOG_CATEGORIES } from "@/lib/blog";
 import { CATEGORY_META, getCategoryMetaBySlug } from "@/lib/categories";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
-import { SITE_URL, SITE_NAME } from "@/lib/constants";
+import { SITE_URL, SITE_NAME, pageTitle } from "@/lib/constants";
 import { KeyTakeaways } from "@/components/blog/KeyTakeaways";
 import { FAQSection } from "@/components/blog/FAQSection";
 
@@ -35,7 +35,7 @@ export async function generateMetadata({
   const ogImage = `${SITE_URL}/images/og/blog.webp`;
 
   return {
-    title: meta.seoTitle,
+    title: pageTitle(meta.seoTitle),
     description: meta.seoDescription,
     alternates: { canonical },
     openGraph: {

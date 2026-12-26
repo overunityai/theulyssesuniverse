@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GreekKeyDivider } from "@/components/ui/GreekKeyDivider";
-import { AUTHOR, AMAZON_LINKS, SITE_URL, SITE_NAME } from "@/lib/constants";
+import { AUTHOR, AMAZON_LINKS, SITE_URL, SITE_NAME, pageTitle } from "@/lib/constants";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, personSchema } from "@/lib/schema";
 
@@ -64,7 +64,7 @@ const OTHER_BOOKS_BRIEF = [
 ];
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: pageTitle(PAGE_TITLE),
   description: PAGE_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/press` },
   openGraph: {

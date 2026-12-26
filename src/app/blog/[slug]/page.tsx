@@ -4,7 +4,7 @@ import Image from "next/image";
 import { compileMDX } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { getAllSlugs, getPostBySlug, getRelatedPosts } from "@/lib/blog";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, pageTitle } from "@/lib/constants";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ShareButtons } from "@/components/ui/ShareButtons";
 import { GreekKeyDivider } from "@/components/ui/GreekKeyDivider";
@@ -38,7 +38,7 @@ export async function generateMetadata({
   const url = `${SITE_URL}/blog/${slug}`;
 
   return {
-    title: post.title,
+    title: pageTitle(post.title),
     description: post.description,
     alternates: {
       canonical: url,

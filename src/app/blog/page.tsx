@@ -6,7 +6,7 @@ import { getAllPosts, BLOG_CATEGORIES } from "@/lib/blog";
 import { CATEGORY_META } from "@/lib/categories";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
-import { SITE_URL, SITE_NAME } from "@/lib/constants";
+import { SITE_URL, SITE_NAME, pageTitle } from "@/lib/constants";
 import { formatDate } from "@/lib/utils";
 import { FAQSection } from "@/components/blog/FAQSection";
 
@@ -43,7 +43,7 @@ const BLOG_INDEX_FAQ = [
 ];
 
 export const metadata: Metadata = {
-  title: BLOG_SEO_TITLE,
+  title: pageTitle(BLOG_SEO_TITLE),
   description: BLOG_SEO_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/blog` },
   openGraph: {

@@ -1,5 +1,18 @@
 export const SITE_URL = "https://theulyssesuniverse.com";
 export const SITE_NAME = "The Ulysses Universe";
+
+/** What src/app/layout.tsx adds to the end of a page's title. */
+export const TITLE_ENDING = ` | ${SITE_NAME}`;
+
+/**
+ * A page title, with the site's name on the end only if there's room. Search
+ * results cut titles off at about 60 characters.
+ */
+export function pageTitle(title: string): string | { absolute: string } {
+  const named = title.includes("Ulysses Universe");
+  return named || title.length + TITLE_ENDING.length > 60 ? { absolute: title } : title;
+}
+
 export const SITE_TAGLINE = "Homer's Odyssey. Reimagined among the stars.";
 export const SITE_DESCRIPTION =
   "A space opera trilogy reimagining Homer's Odyssey. Follow Admiral Ulysses Theron across the cosmos in this epic tale of myth, technology, and the journey home.";
