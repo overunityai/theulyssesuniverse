@@ -17,6 +17,9 @@ import { InlineTOC } from "@/components/blog/InlineTOC";
 import { KeyTakeaways } from "@/components/blog/KeyTakeaways";
 import { FAQSection } from "@/components/blog/FAQSection";
 import { AuthorBio } from "@/components/blog/AuthorBio";
+import { GameCard } from "@/components/blog/GameCard";
+import { GAME_LINKS } from "@/lib/game-links";
+import { remarkGameCard } from "@/lib/remark-game-card";
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -83,7 +86,7 @@ function extractHeadings(content: string): { id: string; text: string; level: nu
 }
 
 // Custom MDX components with heading anchors
-function createMDXComponents() {
+function createMDXComponents(slug: string) {
   const makeHeading = (level: 2 | 3) => {
     const HeadingComponent = ({ children }: { children?: React.ReactNode }) => {
       const text = typeof children === "string" ? children : String(children || "");
@@ -107,6 +110,7 @@ function createMDXComponents() {
   return {
     h2: makeHeading(2),
     h3: makeHeading(3),
+    GameCard: () => <GameCard slug={slug} />,
   };
 }
 
@@ -126,10 +130,10 @@ export default async function BlogPostPage({
 
   const { content: renderedContent } = await compileMDX({
     source: post.content,
-    components: createMDXComponents(),
+    components: createMDXComponents(slug),
     options: {
       mdxOptions: {
-        remarkPlugins: [remarkGfm],
+        remarkPlugins: GAME_LINKS[slug] ? [remarkGfm, remarkGameCard] : [remarkGfm],
       },
     },
   });
