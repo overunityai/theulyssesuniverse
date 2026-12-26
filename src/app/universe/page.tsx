@@ -99,7 +99,7 @@ export default function UniversePage() {
             The Universe
           </h1>
           <p className="font-body text-lg text-text-secondary max-w-2xl mx-auto">
-            Homer's Odyssey reimagined as a space opera. Ancient gods became AI
+            Homer&apos;s Odyssey reimagined as a space opera. Ancient gods became AI
             networks. The wine-dark sea became the Void. And the journey home
             became something far more dangerous.
           </p>

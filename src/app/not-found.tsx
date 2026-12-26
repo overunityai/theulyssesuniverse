@@ -16,8 +16,8 @@ export default function NotFound() {
 
         {/* Description */}
         <p className="font-body text-text-secondary leading-relaxed mb-8">
-          The navigation data's been corrupted. This page doesn't exist - or
-          maybe it did once, before Poseidon got to it. Either way, you're off
+          The navigation data&apos;s been corrupted. This page doesn&apos;t exist - or
+          maybe it did once, before Poseidon got to it. Either way, you&apos;re off
           course.
         </p>
 
@@ -40,10 +40,10 @@ export default function NotFound() {
         {/* Ship status flavour */}
         <div className="mt-16 bg-void-dark border border-border rounded-lg p-4 max-w-sm mx-auto">
           <p className="font-mono text-xs text-text-tertiary">
-            <span className="text-red">WARNING</span> // ROUTE_NOT_FOUND
+            <span className="text-red">WARNING</span>{" // ROUTE_NOT_FOUND"}
           </p>
           <p className="font-mono text-xs text-text-tertiary mt-1">
-            Ship log: "I told them to update the star charts." - Echo
+            Ship log: &quot;I told them to update the star charts.&quot; - Echo
           </p>
         </div>
       </div>

@@ -20,7 +20,7 @@ export default function Error({
           Something went wrong
         </h1>
         <p className="font-body text-text-secondary mb-8">
-          A system malfunction has occurred. The Odyssey's crew is working on it.
+          A system malfunction has occurred. The Odyssey&apos;s crew is working on it.
         </p>
         <button
           onClick={() => reset()}

@@ -1,11 +1,11 @@
 // Small card pictures for "Play this part of the story", cut from the games'
 // own stills and backdrops. Run once, or again when the stills change:
-//   node scripts/build_game_images.cjs
-const path = require("path");
-const sharp = require("sharp");
+//   node scripts/build_game_images.mjs
+import path from "node:path";
+import sharp from "sharp";
 
-const GAMES = path.join(__dirname, "../../theartofwar");
-const OUT = path.join(__dirname, "../public/images/games");
+const GAMES = path.join(import.meta.dirname, "../../theartofwar");
+const OUT = path.join(import.meta.dirname, "../public/images/games");
 const still = (f) => path.join(GAMES, "marketing/stills", `${f}.jpg`);
 const world = (f) => path.join(GAMES, "web/odyssey/assets/worlds", `${f}.jpg`);
 

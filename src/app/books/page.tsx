@@ -69,8 +69,8 @@ export default function BooksPage() {
             The Trilogy
           </h1>
           <p className="font-body text-lg text-text-secondary max-w-2xl mx-auto mb-4">
-            A space opera reimagining of Homer's Odyssey. Gods made of code.
-            A sea made of stars. And one crew's desperate voyage home.
+            A space opera reimagining of Homer&apos;s Odyssey. Gods made of code.
+            A sea made of stars. And one crew&apos;s desperate voyage home.
           </p>
           <p className="font-ui text-sm text-text-tertiary uppercase tracking-wider">
             The trilogy should be read in order
@@ -175,7 +175,7 @@ export default function BooksPage() {
           <p className="font-body text-text-secondary max-w-lg mx-auto mb-4">
             The complete trilogy plus exclusive bonus content: a novella set
             during the Trojan War, character profiles, universe guide, and
-            author's notes on adapting the Odyssey for the stars.
+            author&apos;s notes on adapting the Odyssey for the stars.
           </p>
           <p className="font-mono text-xs text-text-tertiary uppercase tracking-wider mb-8">
             Available on Kindle &amp; Kindle Unlimited
@@ -200,7 +200,7 @@ export default function BooksPage() {
             Ready to board the Odyssey?
           </h2>
           <p className="font-body text-text-secondary max-w-lg mx-auto mb-8">
-            Three books. Ancient gods, hostile space, and a crew that won't quit.
+            Three books. Ancient gods, hostile space, and a crew that won&apos;t quit.
             Book One is live now on Amazon.
           </p>
           <Button href="https://www.amazon.co.uk/dp/B0GNFQM4FN" size="lg" external>

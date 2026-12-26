@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 interface Crumb {
   label: string;
   href?: string;
@@ -12,23 +14,23 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
     <nav aria-label="Breadcrumb" className="mb-6">
       <ol className="flex items-center gap-2 font-ui text-sm text-text-tertiary">
         <li>
-          <a
+          <Link
             href="/"
             className="hover:text-gold transition-colors"
           >
             Home
-          </a>
+          </Link>
         </li>
         {items.map((item, i) => (
           <li key={item.label} className="flex items-center gap-2">
             <span className="text-border" aria-hidden="true">/</span>
             {item.href && i < items.length - 1 ? (
-              <a
+              <Link
                 href={item.href}
                 className="hover:text-gold transition-colors"
               >
                 {item.label}
-              </a>
+              </Link>
             ) : (
               <span className="text-text-secondary" aria-current="page">
                 {item.label}

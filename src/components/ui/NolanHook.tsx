@@ -1,17 +1,16 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import Link from "next/link";
 import { NOLAN_HOOK_EXPIRY } from "@/lib/constants";
 
 export function NolanHook() {
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    if (Date.now() < NOLAN_HOOK_EXPIRY) {
-      setVisible(true);
-    }
-  }, []);
+  // Hidden on the server, then decided by the visitor's own clock.
+  const visible = useSyncExternalStore(
+    () => () => {},
+    () => Date.now() < NOLAN_HOOK_EXPIRY,
+    () => false
+  );
 
   if (!visible) return null;
 
@@ -21,7 +20,7 @@ export function NolanHook() {
         <p className="font-body text-text-secondary text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
           AI is reshaping our world.{" "}
           <span className="text-text-primary font-semibold">The Odyssey</span>{" "}
-          is returning to the big screen. Homer's 3,000-year-old story has never
+          is returning to the big screen. Homer&apos;s 3,000-year-old story has never
           felt more relevant - or more dangerous.
         </p>
         <Link

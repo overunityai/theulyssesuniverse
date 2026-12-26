@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { EmailCapture } from "@/components/ui/EmailCapture";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -42,11 +43,11 @@ export default function FreeChapterPage() {
       />
       <div className="mx-auto max-w-xl px-6 text-center">
         {/* Minimal branding */}
-        <a href="/" className="inline-block mb-12">
+        <Link href="/" className="inline-block mb-12">
           <span className="font-display text-lg text-gold tracking-wider">
             The Ulysses Universe
           </span>
-        </a>
+        </Link>
 
         {/* Headline */}
         <h1 className="font-display text-3xl md:text-4xl text-text-primary tracking-wide mb-6">
@@ -60,7 +61,7 @@ export default function FreeChapterPage() {
 
         <p className="font-body text-text-secondary leading-relaxed mb-8">
           Chapter 1 opens on the bridge of the Odyssey at Troy Station. Enter
-          your email and it's yours - delivered straight to your inbox. No
+          your email and it&apos;s yours - delivered straight to your inbox. No
           strings, no login, no catch.
         </p>
 
@@ -85,12 +86,12 @@ export default function FreeChapterPage() {
 
         {/* Back link */}
         <div className="mt-12">
-          <a
+          <Link
             href="/"
             className="font-ui text-sm text-text-tertiary hover:text-gold transition-colors"
           >
             &larr; Back to theulyssesuniverse.com
-          </a>
+          </Link>
         </div>
       </div>
     </div>

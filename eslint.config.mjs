@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Copied from the games repo, which owns it.
+    "public/shared/**",
   ]),
 ]);
 

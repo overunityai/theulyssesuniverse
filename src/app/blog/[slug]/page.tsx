@@ -367,7 +367,7 @@ export default async function BlogPostPage({
       <section className="py-16 md:py-20">
         <div className="mx-auto max-w-xl px-6 text-center">
           <h2 className="font-display text-2xl text-text-primary tracking-wide mb-4">
-            Don't miss the next dispatch
+            Don&apos;t miss the next dispatch
           </h2>
           <p className="font-body text-text-secondary mb-8">
             New articles on mythology, space opera, and the making of the Ulysses

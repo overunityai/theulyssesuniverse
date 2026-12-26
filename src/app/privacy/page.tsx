@@ -33,7 +33,7 @@ export default function PrivacyPage() {
                 Who we are
               </h2>
               <p className="font-body text-text-secondary leading-relaxed">
-                This website is operated by Sotiris Spyrou ("we," "us," "our") for
+                This website is operated by Sotiris Spyrou (&quot;we,&quot; &quot;us,&quot; &quot;our&quot;) for
                 the purpose of promoting the Ulysses Universe book series. Our
                 website address is https://theulyssesuniverse.com.
               </p>
@@ -203,10 +203,10 @@ export default function PrivacyPage() {
 
             <div>
               <h2 className="font-display text-xl text-text-primary tracking-wide mb-3">
-                Children's privacy
+                Children&apos;s privacy
               </h2>
               <p className="font-body text-text-secondary leading-relaxed">
-                This website is not directed at children under 13. We don't
+                This website is not directed at children under 13. We don&apos;t
                 knowingly collect data from children.
               </p>
             </div>
@@ -236,8 +236,8 @@ export default function PrivacyPage() {
                 .
               </p>
               <p className="font-body text-text-secondary leading-relaxed mt-3">
-                If you're not satisfied with our response, you have the right to
-                lodge a complaint with the Information Commissioner's Office (ICO)
+                If you&apos;re not satisfied with our response, you have the right to
+                lodge a complaint with the Information Commissioner&apos;s Office (ICO)
                 at{" "}
                 <a
                   href="https://ico.org.uk"

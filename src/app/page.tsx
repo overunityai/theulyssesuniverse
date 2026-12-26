@@ -284,7 +284,7 @@ export default function HomePage() {
                 <path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z" />
               </svg>
               <blockquote className="font-body text-text-primary text-sm leading-relaxed italic mb-4">
-                You'll reach home. You'll wish you hadn't.
+                You&apos;ll reach home. You&apos;ll wish you hadn&apos;t.
               </blockquote>
               <p className="font-ui text-xs text-gold/60 uppercase tracking-wider">
                 Calypso - The Blinding
@@ -309,7 +309,7 @@ export default function HomePage() {
                 <path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z" />
               </svg>
               <blockquote className="font-body text-text-primary text-sm leading-relaxed italic mb-4">
-                Home isn't where you left it. It's what you build from the
+                Home isn&apos;t where you left it. It&apos;s what you build from the
                 wreckage.
               </blockquote>
               <p className="font-ui text-xs text-gold/60 uppercase tracking-wider">

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 /**
  * Contact form with two operating modes:
@@ -37,12 +37,8 @@ function getContactEmail() {
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState<string>("");
-  const [accessKey, setAccessKey] = useState<string>("");
-
-  useEffect(() => {
-    // Read the key at mount so SSR build works without the var present.
-    setAccessKey(process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "");
-  }, []);
+  // Next.js puts this in at build time. Without it, the form opens an email.
+  const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "";
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();

@@ -1,4 +1,4 @@
-import { SITE_URL, SITE_NAME, AUTHOR, SOCIAL_LINKS, VERITY_AI, AMAZON_LINKS } from "./constants";
+import { SITE_URL, SITE_NAME, AUTHOR, SOCIAL_LINKS, VERITY_AI } from "./constants";
 import type { BookMeta, BlogPost } from "@/types";
 
 /**

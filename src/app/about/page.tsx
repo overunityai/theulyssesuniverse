@@ -197,28 +197,28 @@ export default function AboutPage() {
                   rise of computers. My first computer was something called a TRS-80
                   from RadioShack. My second was an Atari ST. My culture instilled
                   stories about Odysseus before I could read, and I watched Star Wars
-                  before I could spell "galaxy." The Ulysses Universe is what happens
+                  before I could spell &quot;galaxy.&quot; The Ulysses Universe is what happens
                   when you spend 20 years wondering what those worlds would look like
                   combined.
                 </p>
                 <p>
-                  The trilogy started as a question: what if the Greek gods weren't
+                  The trilogy started as a question: what if the Greek gods weren&apos;t
                   supernatural beings but artificial intelligence? What if Poseidon
-                  didn't send storms - he corrupted your navigation data? What if
+                  didn&apos;t send storms - he corrupted your navigation data? What if
                   the wine-dark sea was the void between stars?
                 </p>
                 <p>
                   Three books later, the answer turned out to be bigger than
-                  expected. The Ulysses Universe isn't just a retelling
-                  of the Odyssey. It's a story about what it means to come home
-                  when home doesn't recognise you anymore. About a father and son
+                  expected. The Ulysses Universe isn&apos;t just a retelling
+                  of the Odyssey. It&apos;s a story about what it means to come home
+                  when home doesn&apos;t recognise you anymore. About a father and son
                   learning to trust each other across impossible distances. About
                   an AI companion who quotes human idioms at broken machinery
                   because encouragement is the only tool she has left.
                 </p>
                 <p>
-                  I write from Warwickshire - Shakespeare's county. When I'm not
-                  building fictional worlds, I'm probably doing my actual day job:
+                  I write from Warwickshire - Shakespeare&apos;s county. When I&apos;m not
+                  building fictional worlds, I&apos;m probably doing my actual day job:
                   engaging in board-level conversations as Founder of{" "}
                   <a
                     href="https://linkedin.com/in/sspyrou"
@@ -248,32 +248,32 @@ export default function AboutPage() {
           </h2>
           <div className="space-y-4 font-body text-text-secondary leading-relaxed">
             <p>
-              Homer's Odyssey is about the journey home. That's it. Strip away
+              Homer&apos;s Odyssey is about the journey home. That&apos;s it. Strip away
               the cyclops and the sirens and the gods meddling in mortal affairs,
-              and you've got a man who wants to see his family again.
+              and you&apos;ve got a man who wants to see his family again.
             </p>
             <p>
-              That's a universal story. It works in ancient Greece. It works in
+              That&apos;s a universal story. It works in ancient Greece. It works in
               modern Britain. And it works in the cold, indifferent expanse of
-              deep space - maybe better than anywhere else. Because space doesn't
-              care if you make it home. There's no current to carry you, no
+              deep space - maybe better than anywhere else. Because space doesn&apos;t
+              care if you make it home. There&apos;s no current to carry you, no
               wind to fill your sails. Just physics, failing systems, and the
               stubbornness to keep going.
             </p>
             <p>
-              The Ulysses Universe takes Homer's framework and rebuilds it. Gods
+              The Ulysses Universe takes Homer&apos;s framework and rebuilds it. Gods
               become AI networks. The Mediterranean becomes a vast sector of
               contested space called the Void. Odysseus becomes Admiral Ulysses
               Theron - blinded in one eye, cursed by a vindictive AI god, and
-              desperately trying to get 120 souls home on a ship that's held
+              desperately trying to get 120 souls home on a ship that&apos;s held
               together by luck and duct tape.
             </p>
             <p>
-              The characters aren't carbon copies. Telemachus isn't just a
-              dutiful son - he's an empath who can feel other people's emotions
-              and it's destroying him. Penelope isn't waiting passively - she's
+              The characters aren&apos;t carbon copies. Telemachus isn&apos;t just a
+              dutiful son - he&apos;s an empath who can feel other people&apos;s emotions
+              and it&apos;s destroying him. Penelope isn&apos;t waiting passively - she&apos;s
               fighting a political war against the Suitors who want to seize
-              Ithaca Station. Echo isn't a faithful dog - she's a robot who
+              Ithaca Station. Echo isn&apos;t a faithful dog - she&apos;s a robot who
               understands humanity better than most humans do.
             </p>
             <p>

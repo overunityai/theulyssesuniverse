@@ -49,7 +49,7 @@ export default function NewsletterPage() {
             Join the Crew
           </h1>
           <p className="font-body text-lg text-text-secondary max-w-2xl mx-auto">
-            The Odyssey's crew roster is open. Sign up for updates from the
+            The Odyssey&apos;s crew roster is open. Sign up for updates from the
             Ulysses Universe - no spam, no filler, just the good stuff.
           </p>
         </div>
@@ -64,7 +64,7 @@ export default function NewsletterPage() {
             {/* Benefits */}
             <div>
               <h2 className="font-display text-2xl text-text-primary tracking-wide mb-8">
-                What you'll get
+                What you&apos;ll get
               </h2>
               <div className="space-y-6">
                 {benefits.map((benefit) => (

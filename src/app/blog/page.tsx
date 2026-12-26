@@ -320,7 +320,7 @@ export default function BlogPage() {
               Transmissions incoming
             </p>
             <p className="font-body text-text-tertiary max-w-md mx-auto">
-              The blog launches soon. Sign up for the newsletter and we'll let
+              The blog launches soon. Sign up for the newsletter and we&apos;ll let
               you know when the first articles drop.
             </p>
           </div>

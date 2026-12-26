@@ -89,8 +89,8 @@ export default function OdysseyPage() {
             The Odyssey
           </h1>
           <p className="font-body text-lg text-text-secondary max-w-2xl mx-auto">
-            She's battered, patched, and held together by luck and an AI goddess
-            whispering through her systems. But she's still flying. And 120
+            She&apos;s battered, patched, and held together by luck and an AI goddess
+            whispering through her systems. But she&apos;s still flying. And 120
             souls depend on her staying that way.
           </p>
         </div>

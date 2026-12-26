@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
@@ -107,9 +108,9 @@ export default async function BookPage({ params }: BookPageProps) {
               <nav className="mb-6" aria-label="Breadcrumb">
                 <ol className="flex items-center gap-2 font-ui text-sm text-text-tertiary">
                   <li>
-                    <a href="/books" className="hover:text-text-primary transition-colors">
+                    <Link href="/books" className="hover:text-text-primary transition-colors">
                       Books
-                    </a>
+                    </Link>
                   </li>
                   <li>/</li>
                   <li className="text-text-secondary">{book.title}</li>
@@ -203,7 +204,7 @@ export default async function BookPage({ params }: BookPageProps) {
                 </p>
                 <p className="font-body text-text-secondary text-sm mb-4">
                   Get all three novels plus exclusive bonus content - a novella,
-                  character profiles, and author's notes.
+                  character profiles, and author&apos;s notes.
                 </p>
                 <Button href={AMAZON_LINKS.collectionUS} external variant="secondary">
                   Get the Collection &rarr;

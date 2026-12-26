@@ -61,7 +61,7 @@ export default function CharactersPage() {
             Characters
           </h1>
           <p className="font-body text-lg text-text-secondary max-w-2xl mx-auto">
-            Six people (and one AI) carrying the weight of Homer's greatest
+            Six people (and one AI) carrying the weight of Homer&apos;s greatest
             story across the stars. None of them asked for this. All of them are
             stuck with it.
           </p>
