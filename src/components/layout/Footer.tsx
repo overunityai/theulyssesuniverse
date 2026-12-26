@@ -76,6 +76,15 @@ export function Footer() {
                 </Link>
               </span>
             ))}
+            <span aria-hidden="true"> · </span>
+            {/* Opens the cookie question again: public/shared/consent.js */}
+            <button
+              type="button"
+              data-consent-open
+              className="cursor-pointer text-text-tertiary hover:text-gold transition-colors"
+            >
+              Cookie choices
+            </button>
           </p>
           <p className="text-text-tertiary text-sm">
             &copy; {new Date().getFullYear()} {copyright}

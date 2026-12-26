@@ -103,18 +103,6 @@ export default function RootLayout({
       className={`${cinzel.variable} ${rajdhani.variable} ${inter.variable} ${jetbrainsMono.variable}`}
       style={{ colorScheme: "dark" }}
     >
-      <head>
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-2STRESEBQN"
-          strategy="afterInteractive"
-        />
-        <Script id="ga4-init" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-2STRESEBQN');`}
-        </Script>
-      </head>
       <body className="bg-void-black text-text-primary font-body antialiased">
         <JsonLd data={organizationSchema()} />
         <JsonLd data={webSiteSchema()} />
@@ -127,6 +115,14 @@ gtag('config', 'G-2STRESEBQN');`}
           {children}
         </main>
         <Footer />
+        {/* Asks before anything is measured. Nothing from Google loads until
+            somebody says yes. Shared with game.theulyssesuniverse.com. */}
+        <Script
+          src="/shared/consent.js"
+          data-id="G-2STRESEBQN"
+          data-about="/privacy#cookies"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

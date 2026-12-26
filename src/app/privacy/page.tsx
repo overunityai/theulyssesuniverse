@@ -4,7 +4,7 @@ import { GreekKeyDivider } from "@/components/ui/GreekKeyDivider";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy policy for theulyssesuniverse.com. How we handle your data, your rights under GDPR and UK DPA 2018.",
+    "What theulyssesuniverse.com stores, who sees it, and how to change your mind. Nothing from Google loads until you say yes.",
 };
 
 export default function PrivacyPage() {
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="font-body text-text-secondary">
-            Last updated: 1 March 2026
+            Last updated: 26 December 2026
           </p>
         </div>
       </section>
@@ -45,21 +45,67 @@ export default function PrivacyPage() {
               </h2>
               <div className="space-y-3 font-body text-text-secondary leading-relaxed">
                 <p>
-                  <strong className="text-text-primary">Email address:</strong>{" "}
-                  When you subscribe to our newsletter or download free content, we
-                  collect your email address. This is processed by MailerLite
-                  (our email service provider) under our data processing agreement.
+                  <strong className="text-text-primary">Your email address,</strong>{" "}
+                  if you join the newsletter or ask for the free chapter. It
+                  goes to MailerLite, the company that sends our emails.
                 </p>
                 <p>
-                  <strong className="text-text-primary">Analytics:</strong>{" "}
-                  We may use privacy-respecting analytics to understand how visitors
-                  use our site. No personally identifiable information is collected
-                  through analytics.
+                  <strong className="text-text-primary">What you write to us,</strong>{" "}
+                  if you get in touch. The contact form passes your message on
+                  as an email, with the name and address that you put in it.
                 </p>
                 <p>
-                  <strong className="text-text-primary">Cookies:</strong>{" "}
-                  This site uses only essential cookies required for the website to
-                  function. We don't use advertising or tracking cookies.
+                  <strong className="text-text-primary">Which pages get read,</strong>{" "}
+                  but only if you say yes to the cookie question. See the next
+                  section.
+                </p>
+                <p>
+                  <strong className="text-text-primary">Ordinary server records.</strong>{" "}
+                  Like any website, ours is sent your IP address and the name of
+                  your browser when you open a page. Our host, Vercel, handles
+                  those to deliver the site and keep it safe.
+                </p>
+              </div>
+            </div>
+
+            <div id="cookies" className="scroll-mt-24">
+              <h2 className="font-display text-xl text-text-primary tracking-wide mb-3">
+                Cookies
+              </h2>
+              <div className="space-y-3 font-body text-text-secondary leading-relaxed">
+                <p>
+                  We ask before we count visits. Nothing from Google loads until
+                  you say yes, and everything works the same if you say no. If
+                  your browser sends the Global Privacy Control signal, we take
+                  that as a no and don&apos;t ask.
+                </p>
+                <ul className="list-disc pl-5 space-y-2">
+                  <li>
+                    <strong className="text-text-primary">uu_consent</strong>{" "}
+                    remembers your answer, yes or no, for 180 days. It covers
+                    this site and game.theulyssesuniverse.com, so you&apos;re
+                    only asked once.
+                  </li>
+                  <li>
+                    <strong className="text-text-primary">_ga</strong> and{" "}
+                    <strong className="text-text-primary">_ga_2STRESEBQN</strong>{" "}
+                    are set by Google Analytics, and only after a yes. They give
+                    your browser a random number, so that two visits can be
+                    counted as one person. They last for up to 180 days. We
+                    don&apos;t use them for adverts.
+                  </li>
+                </ul>
+                <p>
+                  <button
+                    type="button"
+                    data-consent-open
+                    className="cursor-pointer text-gold underline underline-offset-4 hover:text-gold-light transition-colors"
+                  >
+                    Change your answer
+                  </button>{" "}
+                  whenever you like, here or at the foot of any page. If you
+                  switch to no, counting stops and Google&apos;s cookies are
+                  deleted.
                 </p>
               </div>
             </div>
@@ -72,7 +118,8 @@ export default function PrivacyPage() {
                 <li>To send you the newsletter you signed up for</li>
                 <li>To deliver free content (e.g., Chapter 1 PDF)</li>
                 <li>To notify you about book releases and updates</li>
-                <li>To understand which content resonates with readers</li>
+                <li>To answer you when you write to us</li>
+                <li>To see which pages people read, if you&apos;ve said yes</li>
               </ul>
             </div>
 
@@ -81,9 +128,11 @@ export default function PrivacyPage() {
                 Legal basis
               </h2>
               <p className="font-body text-text-secondary leading-relaxed">
-                We process your data based on your consent (GDPR Article 6(1)(a)).
-                You can withdraw consent at any time by unsubscribing from our
-                emails or contacting us directly.
+                Emails and visit counting rest on your consent (UK GDPR and
+                GDPR, Article 6(1)(a)), and you can take it back at any time:
+                unsubscribe, or change your cookie answer. Server records and
+                replies to your messages rest on our legitimate interest in
+                running the site and answering our post (Article 6(1)(f)).
               </p>
             </div>
 
@@ -93,14 +142,22 @@ export default function PrivacyPage() {
               </h2>
               <div className="space-y-3 font-body text-text-secondary leading-relaxed">
                 <p>
-                  Your email address is stored by MailerLite (based in Lithuania, EU)
-                  under their GDPR-compliant data processing agreement. We don't
-                  sell, rent, or share your data with anyone else.
+                  <strong className="text-text-primary">MailerLite</strong>{" "}
+                  (Lithuania, EU) holds the mailing list.
                 </p>
                 <p>
-                  Our website is hosted on Vercel (based in the US) under their
-                  data processing addendum. No personal data is stored on our
-                  hosting servers.
+                  <strong className="text-text-primary">Vercel</strong> (US)
+                  hosts the website.
+                </p>
+                <p>
+                  <strong className="text-text-primary">Google</strong> runs the
+                  visit counting, if you&apos;ve said yes, and may handle that
+                  data in the US.
+                </p>
+                <p>We don&apos;t sell or rent your data to anybody.</p>
+                <p>
+                  Links to Amazon, YouTube, Substack and other sites take you
+                  somewhere with its own privacy policy.
                 </p>
               </div>
             </div>
@@ -110,9 +167,9 @@ export default function PrivacyPage() {
                 How long we keep it
               </h2>
               <p className="font-body text-text-secondary leading-relaxed">
-                We retain your email address for as long as you remain subscribed.
-                When you unsubscribe, your data is deleted from our mailing list
-                within 30 days.
+                We keep your email address for as long as you&apos;re
+                subscribed. When you unsubscribe, the emails stop. Ask us to
+                delete your address altogether and we will.
               </p>
             </div>
 
@@ -159,8 +216,8 @@ export default function PrivacyPage() {
                 Changes to this policy
               </h2>
               <p className="font-body text-text-secondary leading-relaxed">
-                We may update this policy from time to time. Significant changes
-                will be communicated via our newsletter.
+                When what the site does changes, we change this page and the
+                date at the top.
               </p>
             </div>
 
