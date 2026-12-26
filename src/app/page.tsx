@@ -9,12 +9,34 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { BOOKS_DATA } from "@/lib/books";
 import { HOMEPAGE_CHARACTERS } from "@/lib/characters";
 import { AMAZON_LINKS, SITE_URL } from "@/lib/constants";
+import { GAMES } from "@/lib/game-links";
 import {
   webSiteSchema,
   organizationSchema,
   personSchema,
   breadcrumbSchema,
 } from "@/lib/schema";
+
+const HOME_GAMES = [
+  {
+    id: "the-odyssey",
+    name: GAMES.odyssey.name,
+    url: `${GAMES.odyssey.url}?utm_source=website&utm_medium=home&utm_campaign=games`,
+    kind: "Story puzzles in 25 levels",
+    text: "It's year ten, it's 3am, and one of the 108 people asleep on your ship has started to breathe out of time. You walk about, talk to people, work out what's happened, and decide what to do about it.",
+    image: "/images/games/odyssey-02.webp",
+    alt: "The prison warden's great red eye, from level 2 of The Odyssey",
+  },
+  {
+    id: "echos",
+    name: GAMES.echos.name,
+    url: `${GAMES.echos.url}?utm_source=website&utm_medium=home&utm_campaign=games`,
+    kind: "First-person shooter in 25 levels",
+    text: "Twenty years later, there's a goddess in your head who can see one second into the future. Hold on to her and every machine shows you a gold ghost of where it's about to be. Shoot the ghost.",
+    image: "/images/games/echos-25.webp",
+    alt: "A crowd of gold figures under a stormy sky, from ECHOS",
+  },
+];
 
 export default function HomePage() {
   return (
@@ -151,7 +173,68 @@ export default function HomePage() {
 
       <GreekKeyDivider />
 
-      {/* ============ SECTION 5: UNIVERSE TEASER ============ */}
+      {/* ============ SECTION 5: THE GAMES ============ */}
+      <section className="relative py-24 md:py-32">
+        <div className="mx-auto max-w-[1200px] px-6">
+          <div className="text-center mb-16">
+            <p className="font-ui text-sm uppercase tracking-[0.2em] text-gold/80 mb-4">
+              Free in your browser today
+            </p>
+            <h2 className="font-display text-3xl md:text-4xl text-text-primary tracking-wide mb-4">
+              The Games
+            </h2>
+            <p className="font-body text-text-secondary max-w-xl mx-auto">
+              Two games set in the same world. There&apos;s nothing to download
+              and nothing to sign up for, and you don&apos;t need to have read
+              the books.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {HOME_GAMES.map((game) => (
+              <div
+                key={game.id}
+                className="flex flex-col overflow-hidden rounded-lg border border-border bg-void-dark"
+              >
+                <div className="relative aspect-[16/9] bg-void-mid">
+                  <Image
+                    src={game.image}
+                    alt={game.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 560px"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col items-start p-6 md:p-8">
+                  <p className="font-ui text-xs uppercase tracking-[0.15em] text-gold/70 mb-2">
+                    {game.kind}
+                  </p>
+                  <h3 className="font-display text-2xl text-text-primary tracking-wide mb-3">
+                    {game.name}
+                  </h3>
+                  <p className="font-body text-text-secondary leading-relaxed mb-6">
+                    {game.text}
+                  </p>
+                  <a
+                    href={game.url}
+                    target="_blank"
+                    rel="noopener"
+                    data-play={game.id}
+                    data-from="books site home"
+                    className="mt-auto inline-flex items-center justify-center rounded-lg bg-gold px-6 py-2.5 font-ui text-sm font-semibold uppercase tracking-[0.05em] text-void-black transition-colors hover:bg-gold-light"
+                  >
+                    Play {game.name}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <GreekKeyDivider />
+
+      {/* ============ SECTION 6: UNIVERSE TEASER ============ */}
       <section className="relative py-24 md:py-32">
         <div className="mx-auto max-w-[1200px] px-6">
           <div className="text-center mb-16">
@@ -183,7 +266,7 @@ export default function HomePage() {
 
       <GreekKeyDivider />
 
-      {/* ============ SECTION 6: PULL QUOTES ============ */}
+      {/* ============ SECTION 7: PULL QUOTES ============ */}
       <section className="relative py-24 md:py-32 bg-void-dark/30">
         <div className="mx-auto max-w-[1200px] px-6">
           <div className="text-center mb-16">
@@ -239,7 +322,7 @@ export default function HomePage() {
 
       <GreekKeyDivider />
 
-      {/* ============ SECTION 7: WHO THIS IS FOR ============ */}
+      {/* ============ SECTION 8: WHO THIS IS FOR ============ */}
       <section className="relative py-20 md:py-28">
         <div className="mx-auto max-w-[1200px] px-6">
           <div className="text-center mb-12">
@@ -278,7 +361,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ SECTION 8: EMAIL CAPTURE ============ */}
+      {/* ============ SECTION 9: EMAIL CAPTURE ============ */}
       <section className="relative py-24 md:py-32 bg-void-dark/50">
         <div className="mx-auto max-w-[1200px] px-6">
           {/* Decorative border */}

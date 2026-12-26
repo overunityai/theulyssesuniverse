@@ -5,27 +5,27 @@ import { AUTHOR, SITE_URL, SITE_NAME } from "@/lib/constants";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, personSchema } from "@/lib/schema";
 
-const PAGE_TITLE = "Games Press Kit | The Ulysses Universe";
+const PAGE_TITLE = "Games Press Kit";
 const PAGE_DESCRIPTION =
-  "Press resources for the Ulysses Universe games: The Odyssey, a first-person puzzle adventure in 25 levels, with the first level free in the browser, and ECHOS, a first-person shooter in early development. Journalists, reviewers and content creators welcome.";
+  "Press resources for two games by Sotiris Spyrou, both playable free in a browser today: The Odyssey, a story puzzle game, and ECHOS, a first-person shooter.";
 
-// Facts trace to the live build and the project handover. Anything not yet
-// settled (price, store platforms, age rating, launch date) is deliberately
-// absent rather than estimated: this page is quotable.
+// Facts trace to theartofwar/docs/books (the two game books) and to
+// docs/platform/SELLING-PLAN.md. Dates, player numbers and reviews are left out
+// because there aren't any yet. This page gets quoted, so keep it true.
 const VOL_I_FACTS = [
   { label: "Title", value: "The Odyssey" },
   { label: "Subtitle", value: "The Long Way Home" },
-  { label: "Genre", value: "First-person puzzle adventure / sci-fi" },
-  { label: "Length", value: "25 levels, in three parts" },
+  { label: "Genre", value: "First-person story puzzle game / sci-fi" },
+  { label: "Length", value: "25 levels, in three acts. We think six to nine hours, but nobody's been timed from start to end yet." },
   { label: "Engine", value: "Three.js r169, hand-coded, self-hosted" },
-  { label: "Platform", value: "Browser, best on a computer. No download, no sign-up." },
-  { label: "Price", value: "Level 1 is free now. Levels 1 to 3 stay free when the full game opens." },
+  { label: "Platform", value: "Any modern browser, on a computer or a phone. No download, no sign-up." },
+  { label: "Price", value: "Free today. Planned price £7.99, or £12.99 for both games. Levels 1 to 3 will stay free." },
   { label: "Players", value: "Single-player" },
-  { label: "Combat", value: "None to learn. Every level plays differently." },
+  { label: "Combat", value: "No fights to win by reflexes. Each level has its own kind of puzzle." },
   { label: "You play", value: "Ulysses, his son, his wife, and the ship's drone, among others" },
   { label: "Setting", value: "A 20-year crossing home. 108 souls asleep in the hold." },
   { label: "Language", value: "English (en-GB)" },
-  { label: "Status", value: "All 25 levels built. Being polished and played through." },
+  { label: "Status", value: "All 25 levels are playable now. Still being improved as people play it. A Steam version is planned." },
   { label: "Developer", value: "Sotiris Spyrou (solo)" },
   { label: "Publisher", value: "Sotiris Spyrou (self-published)" },
 ];
@@ -33,42 +33,45 @@ const VOL_I_FACTS = [
 const VOL_II_FACTS = [
   { label: "Title", value: "ECHOS" },
   { label: "Genre", value: "First-person shooter / sci-fi" },
-  { label: "Engine", value: "Three.js, the same engine as The Odyssey" },
-  { label: "Platform", value: "Browser first" },
+  { label: "Length", value: "25 levels, in five acts. A test bot that's a good shot takes about 85 minutes, and a person will take longer." },
+  { label: "Engine", value: "Three.js, on the same base as The Odyssey" },
+  { label: "Platform", value: "Any modern browser, on a computer or a phone. No download, no sign-up." },
+  { label: "Price", value: "Free today. Planned price £7.99, or £12.99 for both games. Levels 1 to 6 will stay free." },
   { label: "Players", value: "Single-player" },
-  { label: "Setting", value: "20 years after the trilogy. Olympus Concourse, a city run by its gods." },
-  { label: "You play", value: "A mercenary with a piece of the goddess Athena in their head" },
-  { label: "Money", value: "One price. No microtransactions, no battle pass." },
-  { label: "Status", value: "In early development. Nothing to play yet, and no date." },
+  { label: "Setting", value: "20 years after The Odyssey, in a city that's run by its gods" },
+  { label: "You play", value: "A mercenary with the goddess Athena in your head" },
+  { label: "Violence", value: "You fight machines. There's no blood, and nobody human is killed on screen. There are bright flashes." },
+  { label: "Language", value: "English (en-GB)" },
+  { label: "Status", value: "All 25 levels are playable now. Test bots have finished it. We're waiting to hear from the first person who does." },
   { label: "Developer", value: "Sotiris Spyrou (solo)" },
 ];
 
 const VOL_I_PITCH_VARIANTS = [
   {
     label: "One-line",
-    text: "Homer's Odyssey, in space, as a puzzle adventure in 25 levels.",
+    text: "Homer's Odyssey, in space, as a story puzzle game in 25 levels.",
   },
   {
     label: "Short pitch",
     text:
-      "The Odyssey is a first-person puzzle adventure that plays in your browser. It's year ten of a 20-year crossing, and it's 3am. You're the captain, everybody that you promised to take home is asleep, and one of the pods has started to hum out of tune.",
+      "The Odyssey is a first-person story puzzle game that plays in your browser. It's year ten of a 20-year crossing, and it's 3am. You're the captain, everybody that you promised to take home is asleep, and one of the pods has started to hum out of tune.",
   },
   {
     label: "Medium pitch",
     text:
-      "The Odyssey is a first-person puzzle adventure set in the world of the Ulysses trilogy by Sotiris Spyrou. It has 25 levels, and no two of them play the same way. In one you talk a one-eyed warden out of looking behind him. In another you walk backwards into your own ending. You play the captain, his son, his wife and the ship's drone, across a 20-year crossing with 108 souls asleep in the hold. There's no combat to learn. What you do comes back: a kind lie in Level 3 costs you an hour in Level 15, and what you kept along the way is how you prove who you are when you get home. The first level is free at game.theulyssesuniverse.com/odyssey. No download, no sign-up.",
+      "The Odyssey is a first-person story puzzle game set in the world of the Ulysses trilogy by Sotiris Spyrou. It has 25 levels, and no two of them play the same way. In one you talk a one-eyed warden out of looking behind him. In another you walk backwards into your own ending. You play the captain, his son, his wife and the ship's drone, across a 20-year crossing with 108 souls asleep in the hold. What you do comes back: a kind lie in Level 3 costs you an hour in Level 15, and what you kept along the way is how you prove who you are when you get home. It's free to play today at game.theulyssesuniverse.com/the-odyssey. No download, no sign-up.",
   },
 ];
 
 const VOL_II_PITCH_VARIANTS = [
   {
     label: "One-line",
-    text: "You've got a goddess of war in your head, and she's a better shot than you are.",
+    text: "A shooter where you aim at the future, because the goddess in your head can see one second of it.",
   },
   {
     label: "Short pitch",
     text:
-      "ECHOS is a first-person shooter set 20 years after the trilogy. You're a mercenary in Olympus Concourse, a city that its gods run as a company and as a church. Then a piece of the goddess Athena gets into your head, and with it the evidence of a murder that the others have spent 60 years hiding. They want you erased. She wants you alive.",
+      "ECHOS is a fast first-person shooter with a murder mystery in it. You wake up on the floor of a great hall with the goddess Athena in your head. Hold on to her and the room slows down, and every machine that's attacking you throws a gold ghost of where it's about to be. Shoot the ghost, and a second later the machine walks into it. It's free to play today at game.theulyssesuniverse.com/echos. No download, no sign-up.",
   },
 ];
 
@@ -78,7 +81,6 @@ const VOL_II_PITCH_VARIANTS = [
 const QUOTES = [
   "Year ten of the journey. The fleet is gone. The gods are awake. Ulysses still has not made it home.",
   "One hundred and eight souls asleep in the hold. And the choice of who wakes at Ithaca.",
-  "There is no combat. The weight is in the choice, not the fight.",
   "She made me. Not figuratively. Sixteen years in her gardens. I ran.",
   "The bow is strung. The arrows go where they need to go.",
   "Get up, husband.",
@@ -87,9 +89,8 @@ const QUOTES = [
 const ASSETS = [
   { label: "The Odyssey: share card", url: "https://game.theulyssesuniverse.com/images/odyssey-card.jpg", size: "1200×630" },
   { label: "ECHOS: share card", url: "https://game.theulyssesuniverse.com/images/echos-card.jpg", size: "1200×630" },
-  { label: "Play The Odyssey (free)", url: "https://game.theulyssesuniverse.com/odyssey" },
-  { label: "The Odyssey landing page", url: "https://game.theulyssesuniverse.com/the-odyssey" },
-  { label: "ECHOS", url: "https://game.theulyssesuniverse.com/echos" },
+  { label: "Play The Odyssey", url: "https://game.theulyssesuniverse.com/the-odyssey" },
+  { label: "Play ECHOS", url: "https://game.theulyssesuniverse.com/echos" },
   { label: "Public roadmap", url: "https://game.theulyssesuniverse.com/roadmap" },
   { label: "Devlog (Substack)", url: "https://theulyssesuniverse.substack.com" },
 ];
@@ -134,11 +135,10 @@ export default function GamesPressKitPage() {
           </p>
           <h1 className="text-4xl font-serif mb-4">Games Press Kit</h1>
           <p className="text-lg text-stone-300">
-            Two games set in the Ulysses Universe. The Odyssey is a puzzle
-            adventure in 25 levels, and the first one is free in your browser.
-            ECHOS is a first-person shooter in early development. This page is
-            for press, reviewers, content creators, and anyone covering the
-            games.
+            Two games set in the Ulysses Universe, and you can play both of them
+            free in a browser today. The Odyssey is a story puzzle game in 25
+            levels. ECHOS is a first-person shooter in 25 more. This page is for
+            press, reviewers, content creators, and anyone covering the games.
           </p>
         </header>
 
@@ -147,19 +147,21 @@ export default function GamesPressKitPage() {
         <section className="mb-12">
           <h2>The headline</h2>
           <p>
-            <strong>The Odyssey</strong> retells Homer aboard a starship, as a
-            first-person puzzle adventure. All 25 levels are built, and it&apos;s
-            being polished before the full game opens. Level 1 is free in the
-            browser now. Hand-coded in Three.js by a single developer.
+            <strong>The Odyssey</strong> retells Homer aboard a starship. You
+            walk around, look at things, talk to people, and work out what&apos;s
+            happened. Then you decide what to do about it. All 25 levels are
+            playable now.
           </p>
           <p>
-            <strong>ECHOS</strong> comes next: a first-person shooter, set 20
-            years later in the same world and built on the same engine. It&apos;s
-            in early development, with nothing to play yet.
+            <strong>ECHOS</strong> is set 20 years later. It&apos;s a fast
+            shooter with one odd rule: you can see where every machine will be
+            in a second, so that&apos;s where you aim. All 25 levels are
+            playable now.
           </p>
           <p>
-            They&apos;re deliberately different. One has no combat to learn. The
-            other is all combat. Neither needs you to have read the books.
+            They&apos;re deliberately different, and you can start with either.
+            Neither needs you to have read the books. Both are free today. They
+            will go on sale later, and there&apos;s no date for that yet.
           </p>
         </section>
 
@@ -262,23 +264,22 @@ export default function GamesPressKitPage() {
           <h2>Founder story</h2>
           <p>
             Solo developer in Warwickshire, UK. Sotiris Spyrou has been writing
-            the Ulysses Universe trilogy since 2020. The games are the first two
-            of a planned franchise, both bootstrapped with no external capital
-            raised.
+            the Ulysses Universe trilogy since 2020. He makes the games by
+            himself and pays for them himself.
           </p>
           <p>
-            The bet: 2026 is a moment when AI tooling (Claude, ChatGPT Image 2,
-            ElevenLabs, Suno) lets a solo developer ship at indie scale what
-            would have taken a small team in 2020. The Odyssey is built with that
-            stack, hand-coded in Three.js and small enough to run in a browser tab
-            with no install step.
+            AI tools help with nearly all of it, and he&apos;d rather say so.
+            They help to write and test the code and the words. The Odyssey&apos;s
+            portraits, figures and backdrops were made with AI image tools, then
+            chosen, edited and placed, and some of its scenes have voices from an
+            AI voice service. In ECHOS, every sound is made by the game&apos;s
+            own code while you play. Nothing in either game is made by AI as you
+            play it.
           </p>
           <p>
-            The ECHOS thesis: ship The Odyssey first and give it away. A free
-            game that people finish, talk about, and remember is the cheapest
-            possible proof that the universe holds an audience. That becomes the
-            evidence behind the Kickstarter, alongside the vertical slice, rather
-            than pitching ECHOS off a concept bible alone.
+            Both are written in JavaScript on Three.js, and both run in a browser
+            tab with nothing to install. So far they&apos;ve been tested by
+            programs that play every level, and by a few friends.
           </p>
         </section>
 
@@ -319,7 +320,7 @@ export default function GamesPressKitPage() {
             <Link href="/press" className="text-amber-400">
               main press kit page
             </Link>
-            . For the public roadmap of both games + animation + future media,
+            . For what&apos;s planned next for both games,
             see{" "}
             <Link href="https://game.theulyssesuniverse.com/roadmap" className="text-amber-400">
               the roadmap

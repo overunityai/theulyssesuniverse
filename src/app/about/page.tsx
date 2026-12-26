@@ -384,9 +384,9 @@ export default function AboutPage() {
               trilogy and want to see the strategic logic underneath.
             </p>
             <p className="font-body text-text-secondary leading-relaxed mb-6">
-              The world has its own games as well: The Odyssey, a puzzle
-              adventure in 25 levels, and ECHOS, a first-person shooter in
-              early development.
+              The world has two games as well, and both are free to play in your
+              browser today: The Odyssey, a story puzzle game in 25 levels, and
+              ECHOS, a first-person shooter set 20 years later.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
