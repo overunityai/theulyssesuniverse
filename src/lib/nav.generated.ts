@@ -76,24 +76,45 @@ export const NAV_LINKS: ReadonlyArray<NavLink> = [
       },
       {
         "label": "The Odyssey",
-        "href": "https://game.theulyssesuniverse.com/odyssey",
+        "href": "https://game.theulyssesuniverse.com/the-odyssey",
         "external": true,
-        "description": "The Long Way Home",
+        "description": "Story puzzles",
         "section": "Play now"
       },
       {
         "label": "ECHOS",
         "href": "https://game.theulyssesuniverse.com/echos",
         "external": true,
-        "description": "In production",
-        "section": "Coming"
+        "description": "Shooter",
+        "section": "Play now"
+      },
+      {
+        "label": "Greek Myth Games",
+        "href": "https://game.theulyssesuniverse.com/greek-mythology-games",
+        "external": true,
+        "description": "Guide",
+        "section": "Guides"
+      },
+      {
+        "label": "Story Games Online",
+        "href": "https://game.theulyssesuniverse.com/story-games-online",
+        "external": true,
+        "description": "Guide",
+        "section": "Guides"
+      },
+      {
+        "label": "Walking Simulators",
+        "href": "https://game.theulyssesuniverse.com/walking-simulator-games",
+        "external": true,
+        "description": "Guide",
+        "section": "Guides"
       },
       {
         "label": "Roadmap",
         "href": "https://game.theulyssesuniverse.com/roadmap",
         "external": true,
         "description": "What's next",
-        "section": "Coming"
+        "section": "More"
       }
     ]
   },
@@ -113,7 +134,7 @@ export const NAV_LINKS: ReadonlyArray<NavLink> = [
         "label": "The Daily Glyph",
         "href": "https://game.theulyssesuniverse.com/daily-glyph",
         "external": true,
-        "description": "Deduction",
+        "description": "Code breaking",
         "section": "Daily"
       },
       {
@@ -127,56 +148,56 @@ export const NAV_LINKS: ReadonlyArray<NavLink> = [
         "label": "Pantheon Descends",
         "href": "https://game.theulyssesuniverse.com/invaders",
         "external": true,
-        "description": "Invaders",
+        "description": "Fleet shooter",
         "section": "Arcade"
       },
       {
         "label": "Poseidon's Hunt",
         "href": "https://game.theulyssesuniverse.com/poseidons-hunt",
         "external": true,
-        "description": "Galaxian",
+        "description": "Dive shooter",
         "section": "Arcade"
       },
       {
         "label": "Echo's Vigil",
         "href": "https://game.theulyssesuniverse.com/echos-vigil",
         "external": true,
-        "description": "Maze",
+        "description": "Maze chase",
         "section": "Arcade"
       },
       {
         "label": "Penelope's Vigil",
         "href": "https://game.theulyssesuniverse.com/penelopes-vigil",
         "external": true,
-        "description": "Missiles",
+        "description": "City defence",
         "section": "Arcade"
       },
       {
         "label": "The Salvage Run",
         "href": "https://game.theulyssesuniverse.com/salvage-run",
         "external": true,
-        "description": "Asteroids",
+        "description": "Rock shooter",
         "section": "Arcade"
       },
       {
         "label": "The Pantheon Wall",
         "href": "https://game.theulyssesuniverse.com/pantheon-wall",
         "external": true,
-        "description": "Breakout",
+        "description": "Brick breaker",
         "section": "Arcade"
       },
       {
         "label": "The Tessera Game",
         "href": "https://game.theulyssesuniverse.com/tessera",
         "external": true,
-        "description": "Othello",
+        "description": "Disc flipping",
         "section": "Strategy"
       },
       {
         "label": "Fleet of Olympus",
         "href": "https://game.theulyssesuniverse.com/fleet-of-olympus",
         "external": true,
-        "description": "Battleship",
+        "description": "Sea battle",
         "section": "Strategy"
       },
       {
@@ -284,7 +305,7 @@ export type NavCta = {
 export const NAV_CTA: ReadonlyArray<NavCta> = [
   {
     "label": "Play Free",
-    "href": "https://game.theulyssesuniverse.com/odyssey",
+    "href": "https://game.theulyssesuniverse.com/the-odyssey",
     "style": "primary",
     "external": true
   },
@@ -350,7 +371,7 @@ export const SITE_FOOTER: SiteFooter = {
         },
         {
           "label": "The Odyssey",
-          "href": "https://game.theulyssesuniverse.com/odyssey",
+          "href": "https://game.theulyssesuniverse.com/the-odyssey",
           "external": true
         },
         {
@@ -361,6 +382,21 @@ export const SITE_FOOTER: SiteFooter = {
         {
           "label": "Free Games",
           "href": "https://game.theulyssesuniverse.com/free-games",
+          "external": true
+        },
+        {
+          "label": "Greek Myth Games",
+          "href": "https://game.theulyssesuniverse.com/greek-mythology-games",
+          "external": true
+        },
+        {
+          "label": "Story Games Online",
+          "href": "https://game.theulyssesuniverse.com/story-games-online",
+          "external": true
+        },
+        {
+          "label": "Walking Simulators",
+          "href": "https://game.theulyssesuniverse.com/walking-simulator-games",
           "external": true
         },
         {

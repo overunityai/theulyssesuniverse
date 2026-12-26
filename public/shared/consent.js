@@ -1,6 +1,5 @@
-/* Asks before anything is measured. One file for both sites. The master is theartofwar/web/shared/consent.js.
-   This copy (theulyssesuniverse.com) reads two attributes, because the two sites count into different Analytics properties:
-   data-id="G-..." is the property, and data-about="/privacy#cookies" is where "What we store" goes.
+/* Asks before anything is measured. One file for both sites: copy it to theulyssesuniverse.com as it is.
+   data-id="G-..." is the Analytics property and data-about="/privacy#cookies" is where "What we store" goes, when they aren't this site's.
 
    <script src="/shared/consent.js" defer></script>              asks, if nobody's answered yet
    <script src="/shared/consent.js" data-quiet defer></script>   never asks: it only looks at the answer (the pages with a game on them)
@@ -46,12 +45,12 @@
       st.textContent = '#uu-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:100000;max-width:760px;margin:0 auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;box-sizing:border-box;background:#14141c;color:#f4ecd8;border:1px solid rgba(226,189,88,.5);border-radius:4px;box-shadow:0 12px 50px rgba(0,0,0,.6);font:400 15px/1.5 Inter,system-ui,sans-serif;text-align:left}'
         + '#uu-consent p{flex:1 1 300px;margin:0;color:inherit;font:inherit}#uu-consent a{color:#e2bd58;text-decoration:underline}#uu-consent div{display:flex;gap:10px;flex:0 0 auto}'
         + '#uu-consent button{min-width:96px;min-height:44px;margin:0;padding:10px 18px;border:1px solid #e2bd58;border-radius:3px;background:#1f1f2a;color:#f4ecd8;font:600 16px/1.2 Rajdhani,system-ui,sans-serif;letter-spacing:.04em;text-transform:none;cursor:pointer}#uu-consent button:hover{background:#2d2d3b}#uu-consent button:focus-visible,#uu-consent a:focus-visible{outline:2px solid #fff;outline-offset:2px}'
-        + '@media (max-width:480px){#uu-consent{left:8px;right:8px;bottom:8px;padding:12px 14px;font-size:14px}#uu-consent p{flex-basis:100%}#uu-consent div{width:100%}#uu-consent button{flex:1}}';
+        + '@media (max-width:480px){#uu-consent{left:8px;right:8px;bottom:8px;padding:10px 12px;gap:8px;font-size:14px;line-height:1.4}#uu-consent p{flex-basis:100%}#uu-consent div{width:100%}#uu-consent button{flex:1}}';
       document.head.appendChild(st);
     }
     var now = get();
     box = document.createElement('section'); box.id = 'uu-consent'; box.setAttribute('aria-label', 'Cookies');
-    box.innerHTML = '<p>May we measure how the site and the games are used? It means cookies, and Google Analytics. Everything works the same if you say no.' + (now ? ' You said ' + now + ' last time.' : '') + ' <a href="' + ABOUT + '">What we store</a></p><div><button type="button" data-a="no">No</button><button type="button" data-a="yes">Yes</button></div>';
+    box.innerHTML = '<p>May we measure how the site and games are used, with cookies and Google Analytics? It all works either way.' + (now ? ' You said ' + now + ' last time.' : '') + ' <a href="' + ABOUT + '">What we store</a></p><div><button type="button" data-a="no">No</button><button type="button" data-a="yes">Yes</button></div>';
     box.addEventListener('click', function (e) { var b = e.target.closest('[data-a]'); if (b) answer(b.getAttribute('data-a')); });
     box.addEventListener('keydown', function (e) { e.stopPropagation(); if (e.key === 'Escape') shut(); });   // a game's own keys mustn't hear these
     document.body.insertBefore(box, document.body.firstChild);
