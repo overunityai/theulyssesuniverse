@@ -314,6 +314,14 @@ body {
   vertical-align: top;
 }
 
+/* On a phone, a wide table scrolls by itself instead of widening the page */
+@media (max-width: 640px) {
+  .prose > table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
 /* Responsive table wrapper */
 .prose .table-wrapper {
   overflow-x: auto;

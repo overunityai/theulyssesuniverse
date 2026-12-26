@@ -35,7 +35,8 @@
     document.cookie.split('; ').forEach(function (c) { var n = c.split('=')[0]; if (/^_ga/.test(n)) { put(n, '', 0); document.cookie = n + '=; Path=/; Max-Age=0'; } });
     try { localStorage.removeItem('odyssey.sid'); } catch (e) { /* a private window */ }
   }
-  function answer(v) { put(NAME, v, DAYS * 86400); if (v === 'yes') load(); else unload(); shut(); }
+  function answer(v) { put(NAME, v, DAYS * 86400); if (v === 'yes') load(); else unload(); shut(); tell(); }
+  function tell() { var v = get(); if (v) document.querySelectorAll('[data-consent-now]').forEach(function (e) { e.textContent = v; }); }
   function shut() { if (box) { box.remove(); box = null; } if (back && back.focus) back.focus(); back = null; }
 
   function ask(from) {
@@ -50,7 +51,7 @@
     }
     var now = get();
     box = document.createElement('section'); box.id = 'uu-consent'; box.setAttribute('aria-label', 'Cookies');
-    box.innerHTML = '<p>May we count visits with Google Analytics? It sets cookies. Everything works the same if you say no.' + (now ? ' You said ' + now + ' last time.' : '') + ' <a href="' + ABOUT + '">What we store</a></p><div><button type="button" data-a="no">No</button><button type="button" data-a="yes">Yes</button></div>';
+    box.innerHTML = '<p>May we measure how the site and the games are used? It means cookies, and Google Analytics. Everything works the same if you say no.' + (now ? ' You said ' + now + ' last time.' : '') + ' <a href="' + ABOUT + '">What we store</a></p><div><button type="button" data-a="no">No</button><button type="button" data-a="yes">Yes</button></div>';
     box.addEventListener('click', function (e) { var b = e.target.closest('[data-a]'); if (b) answer(b.getAttribute('data-a')); });
     box.addEventListener('keydown', function (e) { e.stopPropagation(); if (e.key === 'Escape') shut(); });   // a game's own keys mustn't hear these
     document.body.insertBefore(box, document.body.firstChild);
@@ -68,6 +69,6 @@
     else if (window.UU_GAME_META && t.closest('#startBtn')) window.UU.track('play_pressed', { game: window.UU_GAME_META.gameId, from: 'its own page' });
   }, true);
 
-  function start() { if (get() === 'yes') load(); else if (!get() && !quiet && !navigator.globalPrivacyControl) ask(); }
+  function start() { tell(); if (get() === 'yes') load(); else if (!get() && !quiet && !navigator.globalPrivacyControl) ask(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

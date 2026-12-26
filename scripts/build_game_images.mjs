@@ -55,7 +55,7 @@ const PICTURES = {
     // Stills carry captions at the foot and a counter at the top: cut them off.
     const isStill = src.includes("/stills/");
     const box = isStill
-      ? { left: Math.round(width * 0.17), top: Math.round(height * 0.2), width: Math.round(width * 0.66), height: Math.round(height * 0.55) }
+      ? { left: Math.round(width * 0.17), top: Math.round(height * 0.23), width: Math.round(width * 0.66), height: Math.round(height * 0.45) }
       : { left: 0, top: 0, width, height };
     await sharp(src).extract(box).resize(720, 405, { fit: "cover" }).webp({ quality: 76 }).toFile(path.join(OUT, `${name}.webp`));
   }
